@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">FlightInquiry</string>
+    <string name="view_ProgressDialog_Loading">載入中-en</string>
+    <string name="view_ProgressDialog_Wait">請稍後-en</string>
+    <string name="please_wait">Please Wait...</string>
+
 </resources>

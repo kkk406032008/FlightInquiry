@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--app-->
+    <style name="app_theme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="buttonBarButtonStyle">@style/app_Dialog</item>
+        <item name="colorAccent">@color/define_ffff0000</item>
+    </style>
+
+    <style name="app_Dialog" parent="Widget.AppCompat.Button.ButtonBar.AlertDialog">
+        <item name="textAllCaps">false</item>
+    </style>
+
+    <!--DatePickerDialog-->
+    <style name="DatePickerDialog" parent="android:Theme.DeviceDefault.Light.Dialog">
+        <!-- DatePicker -->
+        <item name="android:datePickerStyle">@style/CalendarDatePicker</item>
+        <!-- 選中圓圈顏色-->
+        <item name="android:colorControlActivated">@color/define_ffff0000</item>
+    </style>
+
+    <!--CalendarDatePicker -->
+    <style name="CalendarDatePicker" parent="android:Widget.Material.Light.DatePicker">
+        <!-- API 21 (Android 5.0)Title最頂部背景-->
+        <item name="android:dayOfWeekBackground">@color/define_ffff0000</item>
+        <!-- API 21 (Android 5.0)Title中間背景／API 23 (Android 6.0)Title背景 -->
+        <item name="android:headerBackground">@color/define_ffff0000</item>
+    </style>
+
+    <!--Dialog-->
+    <style name="FullScreenDialog">
+        <!--滿版-->
+        <item name="android:windowIsFloating">false</item>
+    </style>
+</resources>
